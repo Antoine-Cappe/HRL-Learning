@@ -1,5 +1,5 @@
 import io
-import gym
+import gymnasium
 import numpy as np
 import sys
 
